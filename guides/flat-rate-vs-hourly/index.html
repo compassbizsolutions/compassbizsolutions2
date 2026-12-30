@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Flat Rate vs Hourly Pricing: The Math for Trades | Compass</title>
+<meta name="description" content="Flat rate vs hourly pricing: which leaves more in your pocket? A simple worked example, plus a calculator to set a flat price from your own job times."/>
+<link rel="canonical" href="https://www.compassbizsolutions.com/guides/flat-rate-vs-hourly"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Compass Business Solutions"/>
+<meta property="og:title" content="Flat rate vs hourly pricing: which pays you more?"/>
+<meta property="og:description" content="The same job priced two ways, with the math, plus a free calculator to set a flat price from your own job times."/>
+<meta property="og:url" content="https://www.compassbizsolutions.com/guides/flat-rate-vs-hourly"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Flat Rate vs Hourly Pricing: Which Pays You More?","author":{"@type":"Person","name":"Jen Voiselle"},"publisher":{"@type":"Organization","name":"Compass Business Solutions","logo":{"@type":"ImageObject","url":"https://www.compassbizsolutions.com/logo.png"}},"datePublished":"2026-12-02","dateModified":"2026-12-02","mainEntityOfPage":"https://www.compassbizsolutions.com/guides/flat-rate-vs-hourly"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is flat rate pricing better than hourly for trades?","acceptedAnswer":{"@type":"Answer","text":"For jobs you do over and over, flat rate usually works better: the customer knows the price up front, and every time your crew gets faster, you keep the time saved. For work where nobody can know the scope until the walls are open, hourly (or time and materials with a not-to-exceed number) is often the fairer choice. Many shops use both."}},{"@type":"Question","name":"How do I convert my hourly rate to a flat rate?","acceptedAnswer":{"@type":"Answer","text":"Look up how long the last several of that same job really took, average them (bad days included), multiply by your hourly rate, then add your parts at your normal selling price. For example, an average of 3.4 hours at $125 an hour is $425 of labor; add $250 of parts and the flat price is $675."}},{"@type":"Question","name":"What if a flat rate job takes longer than expected?","acceptedAnswer":{"@type":"Answer","text":"You eat the extra time on that job, which is why the price has to be built from your real average, not your best day. Fast jobs and slow jobs even out over the year. If one job keeps running long, that's a sign to re-time it and raise its price, or to fix whatever is slowing it down."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#F4F7FC;color:#1B2E4B;line-height:1.75}
+.nav{background:#1B2E4B;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav-logo{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:white;letter-spacing:1px;text-decoration:none}
+.nav-logo span{color:#C8701A}
+.nav a.nav-link{color:rgba(255,255,255,.75);font-size:14px;text-decoration:none;font-weight:600}
+.hero{background:#1B2E4B;padding:44px 40px 38px;border-bottom:4px solid #C8701A}
+.hero-label{font-size:11px;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,0.5);text-transform:uppercase;margin-bottom:10px}
+.hero-label a{color:inherit;text-decoration:none}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:46px;font-weight:800;color:white;text-transform:uppercase;line-height:1;max-width:760px}
+.hero-sub{color:rgba(255,255,255,.75);margin-top:14px;max-width:640px}
+.byline{color:rgba(255,255,255,.5);font-size:13px;margin-top:14px}
+.container{max-width:760px;margin:0 auto;padding:36px 40px 60px}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;margin:34px 0 10px;line-height:1.1}
+h3.q{font-size:17px;margin:18px 0 4px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px 22px}
+li{margin:0 0 6px}
+.math{background:#fff;border:1px solid #DCE4EF;border-radius:12px;padding:6px 0;margin:10px 0 18px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 18px;border-top:1px solid #EEF2F8;font-size:15.5px}
+.row:first-child{border-top:none}
+.row b{font-variant-numeric:tabular-nums}
+.row.total{background:#FFF6EC;font-weight:700}
+.row.total b{color:#C8701A;font-size:18px}
+.note{font-size:13.5px;color:#5A7291}
+.big{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:56px;color:#C8701A;line-height:1}
+.calc{background:#1B2E4B;color:#F4F7FC;border-radius:14px;padding:22px 22px 18px;margin:16px 0 22px}
+.calc h3{font-family:'Barlow Condensed',sans-serif;font-size:24px;text-transform:uppercase;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.calc label{font-size:13px;color:#C8D8E8;display:block}
+.calc input{width:100%;margin-top:4px;padding:9px 10px;border-radius:8px;border:1px solid #3D6B9E;background:#111E31;color:#fff;font-size:16px;font-family:inherit}
+.out{margin-top:16px;border-top:1px solid #2E4566;padding-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out div{font-size:13px;color:#C8D8E8}
+.out b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:34px;color:#E08930;line-height:1.1}
+.cta{background:#fff;border:1px solid #F2D3AE;border-left:5px solid #C8701A;border-radius:12px;padding:20px 22px;margin:28px 0}
+.cta b{font-size:18px;display:block;margin-bottom:4px}
+.btn{display:inline-block;background:#C8701A;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:12px 20px;margin-top:10px}
+.about{font-size:14px;color:#5A7291;border-top:1px solid #DCE4EF;padding-top:16px;margin-top:30px}
+.footer{background:#1B2E4B;padding:24px 40px;text-align:center;font-size:13px;color:rgba(255,255,255,0.45)}
+.footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+@media(max-width:600px){.hero{padding:32px 16px}.container{padding:28px 16px 48px}.nav{padding:16px}h1{font-size:36px}.grid,.out{grid-template-columns:1fr}.row{padding:9px 14px;font-size:14.5px}}
+</style>
+</head>
+<body>
+<div class="nav"><a class="nav-logo" href="/">COMPASS <span>BUSINESS SOLUTIONS</span></a><a class="nav-link" href="/trades?start=1&src=guide-flat-rate-vs-hourly">Free profit-leak check →</a></div>
+<div class="hero">
+  <div class="hero-label"><a href="/guides">Guides</a> · Pricing</div>
+  <h1>Flat rate vs hourly pricing: which pays you more?</h1>
+  <p class="hero-sub">The same job priced both ways, with the math laid out, plus a calculator that turns your own job times into a flat price.</p>
+  <div class="byline">By Jen Voiselle · Compass Business Solutions</div>
+</div>
+<div class="container">
+  <p>Here's the short answer on flat rate vs hourly pricing: if you price both from the same real numbers, they bring in the same money over a year. The difference is <b>who keeps the time you save</b>. With hourly, every time your crew gets faster, the invoice gets smaller. With flat rate, you keep it.</p>
+  <p>So for jobs you do over and over (a drain clearing, a panel swap, a tune-up, a pool opening, a gutter cleaning), flat rate usually wins. For work where nobody knows the scope until the walls are open, hourly is often the fairer call. Below is the math, one step at a time, with example numbers you can swap for your own.</p>
+
+  <h2>Step 1: Find out how long the job really takes</h2>
+  <p>Not how long it <i>should</i> take. How long it actually took, the last several times. Pull up your last five of the same job. <span class="note">(Example numbers.)</span></p>
+  <div class="math">
+    <div class="row"><span>Job 1</span><b>2.5 hrs</b></div>
+    <div class="row"><span>Job 2</span><b>3 hrs</b></div>
+    <div class="row"><span>Job 3</span><b>3 hrs</b></div>
+    <div class="row"><span>Job 4</span><b>3.5 hrs</b></div>
+    <div class="row"><span>Job 5 (seized fitting, second trip to the supply house)</span><b>5 hrs</b></div>
+    <div class="row total"><span>Average: 17 hours ÷ 5 jobs</span><b>3.4 hrs</b></div>
+  </div>
+  <p>Leave the bad day in. Job 5 is not bad luck; it's part of the job. If you price from your best day, your flat rate will quietly lose money on every job that isn't your best day.</p>
+
+  <h2>Step 2: Turn the hours into a flat price</h2>
+  <p>Multiply the average time by your hourly rate, then add parts at your normal selling price. Say your rate is $125 an hour:</p>
+  <div class="math">
+    <div class="row"><span>Labor: 3.4 hrs × $125</span><b>$425</b></div>
+    <div class="row"><span>Parts, at your normal selling price</span><b>$250</b></div>
+    <div class="row total"><span>Flat price for this job</span><b>$675</b></div>
+  </div>
+  <p class="note">Not sure your parts price is right? See <a href="/guides/material-markup" style="color:#C8701A">how much to mark up materials</a>. Not sure $125 is the right rate? Start with <a href="/guides/real-cost-per-hour" style="color:#C8701A">what your tech really costs per hour</a>.</p>
+
+  <h2>Flat rate vs hourly pricing: the same job, two ways</h2>
+  <p>Now the fun part. Say a billable hour really costs you $68 (wage, taxes, truck and all, from the example in the cost-per-hour guide). The parts make you the same money either way, so let's just compare the labor.</p>
+  <p><b>A fast day: the job takes 2.5 hours.</b></p>
+  <div class="math">
+    <div class="row"><span>Hourly: 2.5 × $125 = $312.50 billed, minus 2.5 × $68 cost</span><b>$142.50</b></div>
+    <div class="row total"><span>Flat rate: $425 billed, minus 2.5 × $68 cost</span><b>$255.00</b></div>
+  </div>
+  <p><b>A slow day: the job takes 5 hours.</b></p>
+  <div class="math">
+    <div class="row"><span>Hourly: 5 × $125 = $625 billed, minus 5 × $68 cost</span><b>$285.00</b></div>
+    <div class="row total"><span>Flat rate: $425 billed, minus 5 × $68 cost</span><b>$85.00</b></div>
+  </div>
+  <p>And across all five jobs? Hourly bills 17 hours × $125 = $2,125. Flat rate bills 5 × $425 = $2,125. <b>Exactly the same.</b> Flat rate isn't a sneaky price increase. It just moves the risk and the reward.</p>
+  <p>Here's where it tips. Say a stocked truck and one fewer supply-house run saves 30 minutes on every one of those jobs. That's 2.5 hours saved across the five.</p>
+  <div class="math">
+    <div class="row"><span>Hourly: you bill 2.5 fewer hours (2.5 × $125 = $312.50 less) and save 2.5 × $68 = $170 in cost</span><b>−$142.50</b></div>
+    <div class="row total"><span>Flat rate: you bill the same $2,125 and save $170 in cost</span><b>+$170.00</b></div>
+  </div>
+  <p>That's a $312.50 swing on five jobs, from the exact same improvement. On hourly, getting better at your job is a pay cut. That never sat right with me.</p>
+
+  <h2>Step 3: Know when hourly is still the right call</h2>
+  <ul>
+    <li><b>Unknown scope.</b> Tracing an intermittent problem, opening up an old house, chasing a leak. Price the diagnosis or use time and materials, with a not-to-exceed number so nobody gets surprised.</li>
+    <li><b>Big custom work.</b> Remodels and additions usually get a full estimate or a contract, not a menu price.</li>
+    <li><b>Jobs you've only done once or twice.</b> You don't have an average yet. Track the time now so it can become a flat price later.</li>
+  </ul>
+  <p>Plenty of shops use both: a flat-rate list for the 20 or 30 jobs they do all the time, and hourly for everything else. That's not wishy-washy. That's just matching the price to how much you know.</p>
+
+  <div class="calc" id="calc">
+    <h3>Set a flat price from your own job times</h3>
+    <div class="grid">
+      <label>Your last few times for this job (hours, commas)<input id="c_times" type="text" inputmode="decimal" value="2.5, 3, 3, 3.5, 5"/></label>
+      <label>Your hourly rate ($)<input id="c_rate" type="number" inputmode="decimal" value="125"/></label>
+      <label>Real cost per billable hour ($)<input id="c_cost" type="number" inputmode="decimal" value="68"/></label>
+      <label>Parts at your selling price ($)<input id="c_parts" type="number" inputmode="decimal" value="250"/></label>
+      <label>How long it took this time (hours)<input id="c_now" type="number" inputmode="decimal" value="2.5"/></label>
+    </div>
+    <div class="out">
+      <div>Average time<b id="o_avg">–</b></div>
+      <div>Flat price (labor + parts)<b id="o_flat">–</b></div>
+      <div>You keep on labor, flat rate<b id="o_kflat">–</b></div>
+      <div>You keep on labor, hourly<b id="o_khour">–</b></div>
+    </div>
+    <p class="note" style="color:#C8D8E8;margin:12px 0 0">"You keep" is labor billed minus what those hours cost you, before office overhead. Parts profit is the same either way, so it's left out.</p>
+  </div>
+
+  <h2>What to do with your number</h2>
+  <ul>
+    <li><b>Start with your top five jobs.</b> The ones you do every week. Time them for a month if you don't have the history, then price them.</li>
+    <li><b>If one job keeps running long,</b> don't just eat it. Either re-time it and raise the price, or fix what's slowing it down (usually parts, paperwork or a missing step at booking).</li>
+    <li><b>Write the prices down in one place</b> so everyone quotes the same number. Two techs quoting two prices for the same job is its own leak.</li>
+    <li><b>Re-check once a year.</b> When wages, insurance or parts go up, your flat prices need to move too.</li>
+  </ul>
+
+  <div class="cta">
+    <b>Not sure which jobs are losing you money?</b>
+    The free profit leak check takes about 5 minutes and shows your top 3 leaks with a dollar amount on each one, using your own numbers. No card.
+    <br/><a class="btn" href="/trades?start=1&src=guide-flat-rate-vs-hourly">Find my top 3 leaks →</a>
+  </div>
+
+  <h2>Questions owners ask</h2>
+  <h3 class="q">Is flat rate pricing better than hourly for trades?</h3>
+  <p>For jobs you do over and over, usually yes: the customer knows the price up front, and every time your crew gets faster, you keep the time saved. For work where nobody can know the scope until the walls are open, hourly (or time and materials with a not-to-exceed number) is often fairer. Many shops use both.</p>
+  <h3 class="q">How do I convert my hourly rate to a flat rate?</h3>
+  <p>Average how long the last several of that job really took, bad days included, multiply by your hourly rate, then add parts at your normal selling price. In the example above, 3.4 hours × $125 is $425 of labor, plus $250 of parts, for a $675 flat price.</p>
+  <h3 class="q">What if a flat rate job takes longer than expected?</h3>
+  <p>You eat the extra time on that job, which is exactly why the price has to come from your real average, not your best day. Fast and slow jobs even out over the year. If one job keeps running long, re-time it and raise its price, or fix whatever is slowing it down.</p>
+
+  <p class="about">Jen Voiselle grew up in Marshfield and spent 23 years in Business Technology Operations in corporate America. She started Compass Business Solutions to help trades and service businesses keep more of what they earn. <a href="/go/call" style="color:#C8701A">Book a free 20-minute call</a>.</p>
+</div>
+<div class="footer">Compass Business Solutions · <a href="/guides">More guides</a> · <a href="/terms-and-conditions.html">Terms</a> · <a href="/privacy-policy.html">Privacy</a></div>
+<script>
+(function(){
+  var ids=['times','rate','cost','parts','now'];
+  function v(k){var n=parseFloat(document.getElementById('c_'+k).value);return isNaN(n)?0:n;}
+  function money(n){return (n<0?'-$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var list=document.getElementById('c_times').value.split(/[,\s]+/).map(parseFloat).filter(function(n){return !isNaN(n)&&n>0;});
+    var avg=list.length?list.reduce(function(a,b){return a+b;},0)/list.length:0;
+    var rate=v('rate'), cost=v('cost'), now=v('now');
+    var labor=avg*rate, flat=labor+v('parts');
+    document.getElementById('o_avg').textContent=(Math.round(avg*100)/100)+' hrs';
+    document.getElementById('o_flat').textContent=money(flat);
+    document.getElementById('o_kflat').textContent=money(labor-now*cost);
+    document.getElementById('o_khour').textContent=money(now*rate-now*cost);
+  }
+  ids.forEach(function(k){document.getElementById('c_'+k).addEventListener('input',calc);});
+  calc();
+})();
+</script>
+<script src="/track.js"></script>
+</body>
+</html>

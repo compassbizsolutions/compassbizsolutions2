@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How Fast Should You Invoice? The Cash Flow Math | Compass</title>
+<meta name="description" content="How fast should you invoice? Same day. Slow invoicing can tie up a month of revenue in our example. The math, plus a free calculator for your numbers."/>
+<link rel="canonical" href="https://www.compassbizsolutions.com/guides/how-fast-to-invoice"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Compass Business Solutions"/>
+<meta property="og:title" content="How fast should you invoice? The cash flow math"/>
+<meta property="og:description" content="Slow invoicing quietly ties up your cash. The step-by-step math for trades owners, plus a free calculator to run it with your own numbers."/>
+<meta property="og:url" content="https://www.compassbizsolutions.com/guides/how-fast-to-invoice"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Fast Should You Invoice? The Cash Flow Math for Trades Owners","author":{"@type":"Person","name":"Jen Voiselle"},"publisher":{"@type":"Organization","name":"Compass Business Solutions","logo":{"@type":"ImageObject","url":"https://www.compassbizsolutions.com/logo.png"}},"datePublished":"2026-12-09","dateModified":"2026-12-09","mainEntityOfPage":"https://www.compassbizsolutions.com/guides/how-fast-to-invoice"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How soon should a contractor send an invoice?","acceptedAnswer":{"@type":"Answer","text":"The same day the job is finished, ideally before the tech leaves the driveway. If that isn't possible yet, aim for within 24 hours. Every day an invoice sits unsent is a day added to how long you wait for your money."}},{"@type":"Question","name":"What payment terms should a home service business use?","acceptedAnswer":{"@type":"Answer","text":"For most residential service work, due on receipt with an easy way to pay by card or bank link works well. For bigger projects, a deposit up front and payments at set milestones keep you from carrying the whole job yourself. Whatever you choose, put it in writing on the estimate before the work starts."}},{"@type":"Question","name":"Should I charge a late fee on invoices?","acceptedAnswer":{"@type":"Answer","text":"A late fee can help, as long as the customer agreed to it in writing before the work started, usually on the estimate and the invoice. Rules on late fees and interest vary by state, so check what's allowed where you work before adding one. Sending invoices the same day and making payment easy usually does more than a late fee."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#F4F7FC;color:#1B2E4B;line-height:1.75}
+.nav{background:#1B2E4B;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav-logo{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:white;letter-spacing:1px;text-decoration:none}
+.nav-logo span{color:#C8701A}
+.nav a.nav-link{color:rgba(255,255,255,.75);font-size:14px;text-decoration:none;font-weight:600}
+.hero{background:#1B2E4B;padding:44px 40px 38px;border-bottom:4px solid #C8701A}
+.hero-label{font-size:11px;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,0.5);text-transform:uppercase;margin-bottom:10px}
+.hero-label a{color:inherit;text-decoration:none}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:46px;font-weight:800;color:white;text-transform:uppercase;line-height:1;max-width:760px}
+.hero-sub{color:rgba(255,255,255,.75);margin-top:14px;max-width:640px}
+.byline{color:rgba(255,255,255,.5);font-size:13px;margin-top:14px}
+.container{max-width:760px;margin:0 auto;padding:36px 40px 60px}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;margin:34px 0 10px;line-height:1.1}
+h3.q{font-size:17px;margin:18px 0 4px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px 22px}
+li{margin:0 0 6px}
+.math{background:#fff;border:1px solid #DCE4EF;border-radius:12px;padding:6px 0;margin:10px 0 18px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 18px;border-top:1px solid #EEF2F8;font-size:15.5px}
+.row:first-child{border-top:none}
+.row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.total{background:#FFF6EC;font-weight:700}
+.row.total b{color:#C8701A;font-size:18px}
+.note{font-size:13.5px;color:#5A7291}
+.big{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:56px;color:#C8701A;line-height:1}
+.calc{background:#1B2E4B;color:#F4F7FC;border-radius:14px;padding:22px 22px 18px;margin:16px 0 22px}
+.calc h3{font-family:'Barlow Condensed',sans-serif;font-size:24px;text-transform:uppercase;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.calc label{font-size:13px;color:#C8D8E8;display:block}
+.calc input{width:100%;margin-top:4px;padding:9px 10px;border-radius:8px;border:1px solid #3D6B9E;background:#111E31;color:#fff;font-size:16px;font-family:inherit}
+.out{margin-top:16px;border-top:1px solid #2E4566;padding-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out div{font-size:13px;color:#C8D8E8}
+.out b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:34px;color:#E08930;line-height:1.1}
+.cta{background:#fff;border:1px solid #F2D3AE;border-left:5px solid #C8701A;border-radius:12px;padding:20px 22px;margin:28px 0}
+.cta b{font-size:18px;display:block;margin-bottom:4px}
+.btn{display:inline-block;background:#C8701A;color:#fff;text-decoration:none;font-weight:700;border-radius:9px;padding:12px 20px;margin-top:10px}
+.about{font-size:14px;color:#5A7291;border-top:1px solid #DCE4EF;padding-top:16px;margin-top:30px}
+.footer{background:#1B2E4B;padding:24px 40px;text-align:center;font-size:13px;color:rgba(255,255,255,0.45)}
+.footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+@media(max-width:600px){.hero{padding:32px 16px}.container{padding:28px 16px 48px}.nav{padding:16px}h1{font-size:36px}.grid,.out{grid-template-columns:1fr}.row{padding:9px 14px;font-size:14.5px}}
+</style>
+</head>
+<body>
+<div class="nav"><a class="nav-logo" href="/">COMPASS <span>BUSINESS SOLUTIONS</span></a><a class="nav-link" href="/trades?start=1&src=guide-how-fast-to-invoice">Free profit-leak check →</a></div>
+<div class="hero">
+  <div class="hero-label"><a href="/guides">Guides</a> · Getting paid</div>
+  <h1>How fast should you invoice?</h1>
+  <p class="hero-sub">The cash flow math behind "I'll do the invoices Sunday night," step by step, with a calculator so you can run it with your own numbers.</p>
+  <div class="byline">By Jen Voiselle · Compass Business Solutions</div>
+</div>
+<div class="container">
+  <p><b>How fast should you invoice?</b> The same day the job is done. Ideally before the truck leaves the driveway, and at the very latest within 24 hours. The clock on getting paid doesn't start when you finish the work. It starts when the customer gets the bill.</p>
+  <p>Most owners know this. Most owners also have a stack of "I'll get to it" invoices on the kitchen table. Here's what that stack really costs, using one simple example. Your numbers will be different. That's the point of the calculator further down.</p>
+
+  <h2>Step 1: Count your days to cash</h2>
+  <p>There are two waits between finishing a job and having the money in the bank. The wait before you send the invoice, and the wait after. Add them up. <span class="note">(Example numbers.)</span></p>
+  <div class="math">
+    <div class="row"><span>Days from job done to invoice sent (invoices done once a week)</span><b>7 days</b></div>
+    <div class="row"><span>Days from invoice sent to payment in the bank</span><b>21 days</b></div>
+    <div class="row total"><span>Days to cash</span><b>28 days</b></div>
+  </div>
+  <p>The first number is the one you control completely. The customer can't pay a bill they haven't seen.</p>
+
+  <h2>Step 2: Turn days into dollars</h2>
+  <p>Now take how much work you bill in a month, and figure out how much of it is "out on the street" at any moment: done, but not paid for.</p>
+  <div class="math">
+    <div class="row"><span>Work billed per month</span><b>$40,000</b></div>
+    <div class="row"><span>÷ 30 days = work done per day</span><b>$1,333</b></div>
+    <div class="row"><span>× days to cash</span><b>28</b></div>
+    <div class="row total"><span>Your money, sitting in customers' pockets</span><b>$37,333</b></div>
+  </div>
+  <p>That's almost a whole month of work you've already paid for. Wages, fuel, materials, all out of your account, while the money for it sits somewhere else.</p>
+
+  <h2>Step 3: See what same-day invoicing frees up</h2>
+  <p>Now say you invoice before leaving the job, with a pay-by-card or bank link right on it. The 7 days before the invoice go to zero. Because paying is easy, say customers now pay in about a week instead of three.</p>
+  <div class="math">
+    <div class="row"><span>New days to cash (0 + 7)</span><b>7 days</b></div>
+    <div class="row"><span>Money out on the street: $1,333 × 7</span><b>$9,333</b></div>
+    <div class="row total"><span>Cash freed up, compared to before</span><b>$28,000</b></div>
+  </div>
+  <p>That's not new sales. It's the same work, the same customers, the same prices. The money just lands in your account about three weeks sooner.</p>
+  <p class="big">$28,000</p>
+  <p>If you've ever floated payroll or a supply house bill on a credit card or a line of credit, this is where it bites. At an example 12% a year, carrying a $28,000 gap costs about <b>$3,360 a year</b> in interest. That's money you pay just to wait for money you already earned.</p>
+
+  <h2>Step 4: Count the invoices that never go out</h2>
+  <p>Here's the quieter leak. When invoicing is a weekly chore, some jobs slip through. A quick add-on, a "we'll catch it next time," a ticket buried in the truck.</p>
+  <p>Say 1 job in 50 never gets billed. <span class="note">(Example only. Check yours by matching last month's calendar to last month's invoices.)</span> On $40,000 a month, that's $800 a month, or <b>$9,600 a year</b>, of work done for free. Same-day invoicing fixes this one too, because the job and the bill happen together.</p>
+
+  <div class="calc" id="calc">
+    <h3>Run it with your numbers</h3>
+    <div class="grid">
+      <label>Work billed per month ($)<input id="c_rev" type="number" inputmode="decimal" value="40000"/></label>
+      <label>Interest rate if you borrow (% per year)<input id="c_apr" type="number" inputmode="decimal" value="12"/></label>
+      <label>Days from job done to invoice sent, now<input id="c_d1" type="number" inputmode="decimal" value="7"/></label>
+      <label>Days from invoice to paid, now<input id="c_d2" type="number" inputmode="decimal" value="21"/></label>
+      <label>Days to invoice, your goal<input id="c_t1" type="number" inputmode="decimal" value="0"/></label>
+      <label>Days from invoice to paid, your goal<input id="c_t2" type="number" inputmode="decimal" value="7"/></label>
+    </div>
+    <div class="out">
+      <div>Cash out on the street now<b id="o_now">–</b></div>
+      <div>Cash out on the street at your goal<b id="o_goal">–</b></div>
+      <div>Cash freed up<b id="o_free">–</b></div>
+      <div>Yearly interest on that gap, if borrowed<b id="o_int">–</b></div>
+    </div>
+  </div>
+
+  <h2>How to invoice the same day (without more nights at the table)</h2>
+  <ol>
+    <li><b>Price before you start.</b> If the price is settled on the estimate, the invoice is just "mark it done." That's a lot easier when you've worked out your <a href="/guides/real-cost-per-hour" style="color:#C8701A">real cost per hour</a> ahead of time.</li>
+    <li><b>Invoice from the job, not the kitchen.</b> Whoever finishes the work sends the bill from their phone before they leave. If that's not realistic yet, the office sends it the same afternoon.</li>
+    <li><b>Put a pay link on every invoice.</b> Card or bank transfer, one tap. "Mail a check" adds days you'll never get back.</li>
+    <li><b>Say the terms out loud.</b> "Due on receipt" on the estimate, on the invoice, and in the conversation at the door.</li>
+    <li><b>Set reminders that go out on their own.</b> A friendly nudge at 3 days, another at 7. Nobody has to remember to be the bad guy.</li>
+    <li><b>For big jobs, don't carry the whole thing.</b> A deposit up front and payments at set milestones keep you from funding the customer's project.</li>
+  </ol>
+
+  <h2>What to do with your number</h2>
+  <ul>
+    <li><b>If your days to invoice are more than 1,</b> start there. It's the one number fully in your hands, and it's usually a process problem, not a people problem.</li>
+    <li><b>If customers take more than 2 weeks to pay,</b> look at how they pay. A pay link and automatic reminders often fix more than a stern phone call.</li>
+    <li><b>If the "cash freed up" number made you sit back,</b> that's your cushion for slow months, which on the South Shore and Cape usually means right about now.</li>
+    <li><b>If you're not sure every job gets billed,</b> match last month's schedule to last month's invoices. It takes an hour and it's usually worth it.</li>
+  </ul>
+  <p>Slow invoicing and <a href="/guides/missed-call-cost" style="color:#C8701A">missed calls</a> are cousins: both are money you already earned the right to, leaking out through the office.</p>
+
+  <div class="cta">
+    <b>Want the full picture, not just invoicing?</b>
+    The free profit leak check takes about 5 minutes and shows your top 3 leaks with a dollar amount on each one, using your own numbers. No card.
+    <br/><a class="btn" href="/trades?start=1&src=guide-how-fast-to-invoice">Find my top 3 leaks →</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3 class="q">How soon should a contractor send an invoice?</h3>
+  <p>The same day the job is finished, ideally before the tech leaves the driveway. If that isn't possible yet, aim for within 24 hours. Every day an invoice sits unsent is a day added to how long you wait for your money.</p>
+  <h3 class="q">What payment terms should a home service business use?</h3>
+  <p>For most residential service work, due on receipt with an easy way to pay by card or bank link works well. For bigger projects, a deposit up front and payments at set milestones keep you from carrying the whole job yourself. Whatever you choose, put it in writing on the estimate before the work starts.</p>
+  <h3 class="q">Should I charge a late fee on invoices?</h3>
+  <p>A late fee can help, as long as the customer agreed to it in writing before the work started, usually on the estimate and the invoice. Rules on late fees and interest vary by state, so check what's allowed where you work before adding one. Sending invoices the same day and making payment easy usually does more than a late fee.</p>
+
+  <p class="about">Jen Voiselle grew up in Marshfield and spent 23 years in Business Technology Operations in corporate America. She started Compass Business Solutions to help trades and service businesses keep more of what they earn. <a href="/go/call" style="color:#C8701A">Book a free 20-minute call</a>.</p>
+</div>
+<div class="footer">Compass Business Solutions · <a href="/guides">More guides</a> · <a href="/terms-and-conditions.html">Terms</a> · <a href="/privacy-policy.html">Privacy</a></div>
+<script>
+(function(){
+  var ids=['rev','apr','d1','d2','t1','t2'];
+  function v(k){var n=parseFloat(document.getElementById('c_'+k).value);return isNaN(n)||n<0?0:n;}
+  function whole(n){return (n<0?'-$':'$')+Math.round(Math.abs(n)).toLocaleString('en-US');}
+  function calc(){
+    var perDay=v('rev')/30;
+    var now=perDay*(v('d1')+v('d2'));
+    var goal=perDay*(v('t1')+v('t2'));
+    var freed=now-goal;
+    var interest=Math.max(freed,0)*v('apr')/100;
+    document.getElementById('o_now').textContent=whole(now);
+    document.getElementById('o_goal').textContent=whole(goal);
+    document.getElementById('o_free').textContent=whole(freed);
+    document.getElementById('o_int').textContent=whole(interest);
+  }
+  ids.forEach(function(k){document.getElementById('c_'+k).addEventListener('input',calc);});
+  calc();
+})();
+</script>
+<script src="/track.js"></script>
+</body>
+</html>
